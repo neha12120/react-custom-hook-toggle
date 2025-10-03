@@ -1,0 +1,20 @@
+{
+  "name": "teametoggle",
+  "version": "1.0.0",
+  "description": "A Toggle App  .",
+  "source": "public/index.html",
+  "default": "index.js",
+  "scripts": {
+    "start": "parcel public/index.html --no-cache",
+    "build": "parcel build public/index.html"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
